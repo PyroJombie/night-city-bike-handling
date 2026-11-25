@@ -1,0 +1,14 @@
+# Bike inertia: GVF doubled the moment of inertia (roll resistance), which is why
+# the bike refuses to lean no matter what bikeMaxTilt says.
+# The values below are vanilla ones, taken from GVF's own "was" comments.
+Vehicle.VehicleDriveModelData_Arch:
+  momentOfInertia: { x: 220, y: 42, z: 210 }
+  center_of_mass_offset: { x: 0.0, y: -0.02, z: 0.11 }
+
+Vehicle.VehicleDriveModelDataDefault_2w:
+  momentOfInertia: { x: 170, y: 38, z: 120 }
+  center_of_mass_offset: { x: 0.0, y: 0.02, z: 0.15 }
+
+Vehicle.VehicleDriveModelData_BrennanDirt:
+  momentOfInertia: { x: 170, y: 38, z: 120 }
+  center_of_mass_offset: { x: 0.0, y: 0.02, z: 0.15 }

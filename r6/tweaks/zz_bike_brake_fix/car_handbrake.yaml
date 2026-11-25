@@ -1,0 +1,16 @@
+# Car handbrake: give exotics / supersport (Caliburn, Aerondight, Turbo-R...) their drift back.
+# General Vehicle Fixes sets the "EPB ABS" group to almost full grip with zero fade,
+# which is why the Caliburn refuses to slide at all. These values loosen the rear
+# wheel a bit so the handbrake actually rotates the car, without making it a drift car.
+
+Vehicle.HandbrakeFrictionModifier_Exotic:
+  postHandbrakeTractionBoost: 0.05
+  blendOutTime: 0.06
+  rearWheelsLatFrictionCoef: 0.55
+  rearWheelsLongFrictionCoef: 1.6
+
+Vehicle.VehicleDriveModelData_SuperSport_AWD_inline3:
+  postHandbrakeTractionBoost: 0.05
+  blendOutTime: 0.06
+  rearWheelsLatFrictionCoef: 0.55
+  rearWheelsLongFrictionCoef: 1.6

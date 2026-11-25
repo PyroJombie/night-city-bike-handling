@@ -1,0 +1,32 @@
+﻿# Bike cornering v10 - values are DEGREES.
+# Added airResistanceFactor: lower drag = higher top speed (vanilla ~0.35).
+# bikeTiltReturnSpeed 110 keeps the bike standing up after a lean.
+Vehicle.VehicleDriveModelDataDefault_2w:
+  bikeMaxTilt: 79
+  bikeTiltSpeed: 225
+  bikeTiltReturnSpeed: 110
+  airResistanceFactor: 0.18
+  turnUpdateInputFastChangeSpeed: 0.7
+  turnUpdateInputSlowChangeSpeed: 0.15
+
+Vehicle.VehicleDriveModelData_Arch:
+  bikeMaxTilt: 79
+  bikeTiltSpeed: 225
+  bikeTiltReturnSpeed: 110
+  bikeTiltCustomSpeed: 230
+  airResistanceFactor: 0.18
+  turnUpdateInputFastChangeSpeed: 0.7
+  turnUpdateInputSlowChangeSpeed: 0.15
+
+Vehicle.VehicleDriveModelData_BrennanDirt:
+  bikeMaxTilt: 79
+  bikeTiltSpeed: 225
+  bikeTiltReturnSpeed: 110
+  airResistanceFactor: 0.18
+
+Vehicle.VehicleDriveModelDataDefaultYaibaKusanagi:
+  bikeMaxTilt: 79
+  bikeTiltSpeed: 225
+  bikeTiltReturnSpeed: 110
+  airResistanceFactor: 0.18
+

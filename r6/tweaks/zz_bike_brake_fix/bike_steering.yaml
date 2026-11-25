@@ -1,0 +1,7 @@
+# Steering lock back up: the tap softness comes from turnUpdateInputFastChangeSpeed,
+# not from starving the bike of wheel angle. 37 was too little lock to hold a line.
+Vehicle.VehicleDriveModelDataDefaultYaibaKusanagi:
+  maxWheelTurnDeg: 38   # GVF 34, vanilla 54
+
+Vehicle.VehicleDriveModelData_Arch:
+  maxWheelTurnDeg: 50   # GVF 44, vanilla 64

@@ -1,0 +1,14 @@
+﻿# Bike launch grip v2: the burnout helper still spins the rear wheel on pull-away.
+# GVF's burnout setup for bikes (minBrakeForceModifier 0.0 / maxBrakeForceModifier 0.2)
+# is what changed vs vanilla, so push the grip bonus way up on the bike burnout records.
+Vehicle.VehicleBurnOutDefault_2w:
+  burnOutGripBonus: 7.0
+
+Vehicle.VehicleBurnOut_Arch:
+  burnOutGripBonus: 7.0
+
+Vehicle.VehicleDriveModelDataDefaultYaibaKusanagi_inline6:
+  burnOutGripBonus: 7.0
+
+
+

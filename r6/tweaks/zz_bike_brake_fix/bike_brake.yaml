@@ -1,0 +1,6 @@
+# Bike handbrake v4: tighter again (~1/3 more grip, less bite).
+Vehicle.HandbrakeFrictionModifier_2w:
+  postHandbrakeTractionBoost: 0.0
+  blendOutTime: 0.3
+  rearWheelsLatFrictionCoef: 2.8
+  rearWheelsLongFrictionCoef: 2.6
