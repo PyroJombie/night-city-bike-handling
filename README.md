@@ -34,9 +34,9 @@
 | `maxWheelTurnDeg` (Kusanagi) | 54° | **38°** |
 | `airResistanceFactor` (Arch) | ~0.8 | **0.55** |
 | `burnOutGripBonus` (сцепление на старте) | 7 | **7 (ваниль, не буксует)** |
-| Тормоз передний (Arch) | 600 | **900** |
-| Тормоз задний (Arch) | 600 | **850** |
-| Тормоз (Brennan/Kusanagi) | 840/650 | **1000** |
+| Тормоз передний (Arch) | 600 | **1100** |
+| Тормоз задний (Arch) | 600 | **1000** |
+| Тормоз (Brennan/Kusanagi) | 840/650 | **1200** |
 | `momentOfInertia` (Arch) | 220/42/210 | ваниль (GVF задирал до 220/84/420) |
 
 Ручник (`HandbrakeFrictionModifier_2w`): `lat 2.8`, `long 2.6`, `blendOut 0.3` —
@@ -65,9 +65,9 @@ CVO в рантайме перетирает TweakDB, поэтому часть 
 | `gripBonusMaxLaunchSpeed` | 1.75 | **9.75** (ваниль) |
 | `gripBonusMaxSpeedMultiplier` | 1.1 | **1.9** (ваниль) |
 | `ForwardWeightTransferFactor` | 0.01 | **1.0** (ваниль) |
-| `MaxBrakingTorqueFront` | 600 | **900** |
-| `MaxBrakingTorqueRear` | 600 | **850** |
-| `BrakingFrictionFactor` | 0.75 | **1.05** |
+| `MaxBrakingTorqueFront` | 600 | **1100** |
+| `MaxBrakingTorqueRear` | 600 | **1000** |
+| `BrakingFrictionFactor` | 0.75 | **1.25** |
 | `MaxHandbrakeTorque` | 1000 | **не тронут** |
 
 ### Arch Jackie (`arch_superbike_jackie_tweak.lua`)
@@ -82,9 +82,9 @@ CVO в рантайме перетирает TweakDB, поэтому часть 
 |---|---|---|
 | `WheelsFrictionMapToSet` | `DirtTire` | **`Default`** |
 | `ForwardWeightTransferFactor` | 0.01 | **1.0** |
-| `MaxBrakingTorqueFront` | 840 / 650 / 840 | **1000** |
-| `MaxBrakingTorqueRear` | 460 / 550 / 460 | **700** |
-| `BrakingFrictionFactor` | 0.8 / 0.9 / 0.82 | **1.1** |
+| `MaxBrakingTorqueFront` | 840 / 650 / 840 | **1200** |
+| `MaxBrakingTorqueRear` | 460 / 550 / 460 | **850** |
+| `BrakingFrictionFactor` | 0.8 / 0.9 / 0.82 | **1.3** |
 
 ---
 
@@ -116,7 +116,7 @@ r6/tweaks/General Vehicle Fixes/Base/DriveHelpers/RotationLimiter.yaml -> Rotati
    Cyberpunk 2077/r6/tweaks/zz_bike_brake_fix
    ```
 
-4. Запустите патч CVO (PowerShell от администратора):
+4. Запустите патч CVO (PowerShell):
 
    ```powershell
    powershell -ExecutionPolicy Bypass -File .\tools\patch-cvo.ps1
@@ -145,7 +145,7 @@ r6/tweaks/General Vehicle Fixes/Base/DriveHelpers/RotationLimiter.yaml -> Rotati
 
 ## Важно: Vortex
 
-Vortex считает файлы CVO/ GVF своими и при **Deploy** вернёт оригиналы, а наши `.off`
+Vortex считает файлы CVO/GVF своими и при **Deploy** вернёт оригиналы, а наши `.off`
 перезапишет. Варианты:
 
 - не нажимать Deploy после установки;
@@ -167,7 +167,7 @@ Vortex считает файлы CVO/ GVF своими и при **Deploy** ве
 | Байк долго выпрямляется | `bikeTiltReturnSpeed` (110) |
 | Ручник скользит | `rearWheelsLatFrictionCoef` (2.8) |
 | Ручник слабо тормозит | `rearWheelsLongFrictionCoef` (2.6) |
-| Тормоз резче | `MaxBrakingTorqueFront/Rear` и `BrakingFrictionFactor` в CVO |
+| Тормоз резче | `MaxBrakingTorqueFront/Rear` и `BrakingFrictionFactor` в CVO (сейчас 1100/1000/1.25) |
 | Больше максималка | `MaxTorque` и `airResistanceFactor` в CVO |
 
 **Внимание:** `bikeMaxTilt`/`bikeTiltSpeed`/`bikeTiltReturnSpeed` — в **градусах**,

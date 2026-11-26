@@ -1,4 +1,4 @@
-# Night City Bike Handling - patch script
+﻿# Night City Bike Handling - patch script
 # Applies bike handling fixes to a local Cyber Vehicle Overhaul (CVO) install.
 # Original files are backed up next to them as *.lua.bak
 #
@@ -81,9 +81,9 @@ $patches = @{
         @('gripBonusMaxLaunchSpeed = 1\.75', 'gripBonusMaxLaunchSpeed = 9.75'),
         @('gripBonusMaxSpeedMultiplier = 1\.1', 'gripBonusMaxSpeedMultiplier = 1.9'),
         @('ForwardWeightTransferFactor = 0\.01', 'ForwardWeightTransferFactor = 1.0'),
-        @('MaxBrakingTorqueFront = 600\*BrakingTorqueMult', 'MaxBrakingTorqueFront = 900*BrakingTorqueMult'),
-        @('MaxBrakingTorqueRear = 600\*BrakingTorqueMult', 'MaxBrakingTorqueRear = 850*BrakingTorqueMult'),
-        @('BrakingFrictionFactor = 0\.75\*BrakingFrictionFactorMult', 'BrakingFrictionFactor = 1.05*BrakingFrictionFactorMult')
+        @('MaxBrakingTorqueFront = 600\*BrakingTorqueMult', 'MaxBrakingTorqueFront = 1100*BrakingTorqueMult'),
+        @('MaxBrakingTorqueRear = 600\*BrakingTorqueMult', 'MaxBrakingTorqueRear = 1000*BrakingTorqueMult'),
+        @('BrakingFrictionFactor = 0\.75\*BrakingFrictionFactorMult', 'BrakingFrictionFactor = 1.25*BrakingFrictionFactorMult')
     )
     "arch_superbike_jackie_tweak.lua" = @(
         @('MaxTorque = 255\*MaxTorqueMult', 'MaxTorque = 295*MaxTorqueMult'),
@@ -97,29 +97,29 @@ $patches = @{
         @('gripBonusMaxLaunchSpeed = 1\.75', 'gripBonusMaxLaunchSpeed = 9.75'),
         @('gripBonusMaxSpeedMultiplier = 1\.1', 'gripBonusMaxSpeedMultiplier = 1.9'),
         @('ForwardWeightTransferFactor = 0\.01', 'ForwardWeightTransferFactor = 1.0'),
-        @('MaxBrakingTorqueFront = 600\*BrakingTorqueMult', 'MaxBrakingTorqueFront = 900*BrakingTorqueMult'),
-        @('MaxBrakingTorqueRear = 600\*BrakingTorqueMult', 'MaxBrakingTorqueRear = 850*BrakingTorqueMult'),
-        @('BrakingFrictionFactor = 0\.75\*BrakingFrictionFactorMult', 'BrakingFrictionFactor = 1.05*BrakingFrictionFactorMult'),
+        @('MaxBrakingTorqueFront = 600\*BrakingTorqueMult', 'MaxBrakingTorqueFront = 1100*BrakingTorqueMult'),
+        @('MaxBrakingTorqueRear = 600\*BrakingTorqueMult', 'MaxBrakingTorqueRear = 1000*BrakingTorqueMult'),
+        @('BrakingFrictionFactor = 0\.75\*BrakingFrictionFactorMult', 'BrakingFrictionFactor = 1.25*BrakingFrictionFactorMult'),
         @('(?m)^--\tTweakDB:SetFlat\(RearWheelSuspension\.\."\.maxBrakingTorque", MaxBrakingTorqueRear\)', "`tTweakDB:SetFlat(RearWheelSuspension..`".maxBrakingTorque`", MaxBrakingTorqueRear)")
     )
     "brennan_apollo_tweak.lua" = @(
-        @('MaxBrakingTorqueFront = 840\.0', 'MaxBrakingTorqueFront = 1000'),
-        @('MaxBrakingTorqueRear = 460\.0', 'MaxBrakingTorqueRear = 700'),
-        @('BrakingFrictionFactor = 0\.8', 'BrakingFrictionFactor = 1.1'),
+        @('MaxBrakingTorqueFront = 840\.0', 'MaxBrakingTorqueFront = 1200'),
+        @('MaxBrakingTorqueRear = 460\.0', 'MaxBrakingTorqueRear = 850'),
+        @('BrakingFrictionFactor = 0\.8', 'BrakingFrictionFactor = 1.3'),
         @('ForwardWeightTransferFactor = 0\.01', 'ForwardWeightTransferFactor = 1.0'),
         @('WheelsFrictionMapToSet = \[\[BikeDrivingFrictionMap\.DirtTire\]\]', 'WheelsFrictionMapToSet = [[BikeDrivingFrictionMap.Default]]')
     )
     "kusanagi_ct3x_tweak.lua" = @(
-        @('MaxBrakingTorqueFront = 650', 'MaxBrakingTorqueFront = 1000'),
-        @('MaxBrakingTorqueRear = 550', 'MaxBrakingTorqueRear = 700'),
-        @('BrakingFrictionFactor = 0\.90', 'BrakingFrictionFactor = 1.1'),
+        @('MaxBrakingTorqueFront = 650', 'MaxBrakingTorqueFront = 1200'),
+        @('MaxBrakingTorqueRear = 550', 'MaxBrakingTorqueRear = 850'),
+        @('BrakingFrictionFactor = 0\.90', 'BrakingFrictionFactor = 1.3'),
         @('ForwardWeightTransferFactor = 0\.01', 'ForwardWeightTransferFactor = 1.0'),
         @('WheelsFrictionMapToSet = \[\[BikeDrivingFrictionMap\.DirtTire\]\]', 'WheelsFrictionMapToSet = [[BikeDrivingFrictionMap.Default]]')
     )
     "_dlc_brennan_apollo_650s_tweak.lua" = @(
-        @('MaxBrakingTorqueFront = 840\.0000', 'MaxBrakingTorqueFront = 1000'),
-        @('MaxBrakingTorqueRear = 460\.0000', 'MaxBrakingTorqueRear = 700'),
-        @('BrakingFrictionFactor = 0\.82', 'BrakingFrictionFactor = 1.1'),
+        @('MaxBrakingTorqueFront = 840\.0000', 'MaxBrakingTorqueFront = 1200'),
+        @('MaxBrakingTorqueRear = 460\.0000', 'MaxBrakingTorqueRear = 850'),
+        @('BrakingFrictionFactor = 0\.82', 'BrakingFrictionFactor = 1.3'),
         @('ForwardWeightTransferFactor = 0\.01', 'ForwardWeightTransferFactor = 1.0'),
         @('WheelsFrictionMapToSet = \[\[BikeDrivingFrictionMap\.DirtTire\]\]', 'WheelsFrictionMapToSet = [[BikeDrivingFrictionMap.Default]]')
     )
@@ -185,3 +185,4 @@ Write-Host ""
 Write-Host "Done. Patched $changed CVO file(s)." -ForegroundColor Cyan
 Write-Host "Backups: *.lua.bak next to the originals." -ForegroundColor DarkGray
 Write-Host "Rollback: tools\restore-cvo.ps1" -ForegroundColor DarkGray
+
